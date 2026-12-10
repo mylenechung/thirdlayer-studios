@@ -10,7 +10,7 @@ const client = createClient({
   projectId: 'dfj6gqw9',
   dataset:   'production',
   apiVersion: '2024-01-01',
-  token: 'skBKKqA0a1wO1GQMQmEh82Y2XK1tt0U9jIdl9qrrKkM3QNuNVYq4h5JmcYfp6MqVZrBRY9WN88BQGxfHomg32P2rnbsj9j6Tp0BKyDewMSgHfzcqXpP6kqUmfbgZqSWuChiXBW3GvPAjx3qhDFREVCMcyh4n4mck99MmJy6R9GYVK3tKAMrR',
+  token: process.env.SANITY_API_TOKEN,
   useCdn: false,
 });
 
